@@ -1,0 +1,95 @@
+{
+  "categories": [
+    {
+      "categoryName": "Software Development",
+      "jobs": [
+        {
+          "title": "Flutter Developer",
+          "description": "Develop and maintain cross-platform mobile apps using Flutter.",
+          "experience": "2 years",
+          "skills": ["Flutter"]
+        },
+        {
+          "title": "Backend Developer",
+          "description": "Build scalable backend services and APIs using Node.js.",
+          "experience": "2-4 years",
+          "skills": ["Node.js", "MongoDB", "Express", "API Design"]
+        },
+        {
+          "title": "Frontend Developer",
+          "description": "Create responsive UI using React.js and modern web technologies.",
+          "experience": "1-3 years",
+          "skills": ["React", "JavaScript", "HTML", "CSS"]
+        }
+      ]
+    },
+    {
+      "categoryName": "Data Science",
+      "jobs": [
+        {
+          "title": "Data Analyst",
+          "description": "Analyze datasets and generate actionable insights.",
+          "experience": "1-2 years",
+          "skills": ["Python", "Excel", "SQL", "Power BI"]
+        },
+        {
+          "title": "Machine Learning Engineer",
+          "description": "Develop and deploy ML models for real-world applications.",
+          "experience": "2-5 years",
+          "skills": ["Python", "TensorFlow", "Scikit-learn", "Data Preprocessing"]
+        }
+      ]
+    },
+    {
+      "categoryName": "UI/UX Design",
+      "jobs": [
+        {
+          "title": "UI Designer",
+          "description": "Design modern, user-friendly mobile and web interfaces.",
+          "experience": "1-3 years",
+          "skills": ["Figma", "Adobe XD", "UI Design", "Prototyping"]
+        },
+        {
+          "title": "UX Researcher",
+          "description": "Conduct usability studies and user interviews to guide design decisions.",
+          "experience": "1-4 years",
+          "skills": ["User Research", "Usability Testing", "Wireframing"]
+        }
+      ]
+    },
+    {
+      "categoryName": "Marketing",
+      "jobs": [
+        {
+          "title": "Digital Marketing Executive",
+          "description": "Plan and execute online marketing campaigns to drive engagement.",
+          "experience": "1-3 years",
+          "skills": ["SEO", "Google Ads", "Social Media Marketing"]
+        },
+        {
+          "title": "Content Writer",
+          "description": "Create engaging content for blogs, websites, and social media.",
+          "experience": "0-2 years",
+          "skills": ["Writing", "Editing", "SEO", "Content Strategy"]
+        }
+      ]
+    },
+    {
+      "categoryName": "Human Resources",
+      "jobs": [
+        {
+          "title": "HR Executive",
+          "description": "Manage recruitment, onboarding, and employee relations.",
+          "experience": "1-3 years",
+          "skills": ["Recruitment", "Communication", "HR Policies"]
+        },
+        {
+          "title": "Talent Acquisition Specialist",
+          "description": "Source and interview candidates for technical and non-technical roles.",
+          "experience": "2-5 years",
+          "skills": ["Sourcing", "Interviewing", "ATS", "Negotiation"]
+        }
+      ]
+    }
+  ]
+}

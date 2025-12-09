@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "118840279201",
+    "project_id": "job-portal-a7342",
+    "storage_bucket": "job-portal-a7342.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:118840279201:android:5212bb2e5f2a1443d6b0e0",
+        "android_client_info": {
+          "package_name": "com.example.new_learning_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5874d5K2hyfkI96CJHlbc-CY_MXPGJao"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

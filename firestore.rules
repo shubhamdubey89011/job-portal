@@ -1,0 +1,80 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ---------------------------
+    // USERS collection
+    // ---------------------------
+    match /users/{userId} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // ---------------------------
+    // EMPLOYERS collection
+    // ---------------------------
+    match /employers/{employerId} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null && request.auth.uid == employerId;
+    }
+
+    // ---------------------------
+    // JOBS collection
+    // ---------------------------
+    match /jobs/{jobId} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null &&
+                   request.auth.uid == resource.data.employerId;
+    }
+
+    // ---------------------------
+    // CHATS collection
+    // ---------------------------
+    match /chats/{chatId} {
+
+      allow read: if request.auth != null &&
+                  (request.auth.uid == resource.data.userId ||
+                   request.auth.uid == resource.data.employerId);
+
+      allow write: if request.auth != null &&
+                   (request.auth.uid == request.resource.data.userId ||
+                    request.auth.uid == request.resource.data.employerId);
+
+      // Subcollection: messages
+      match /messages/{msgId} {
+
+        allow read: if request.auth != null &&
+          (
+            request.auth.uid == resource.data.senderId ||
+            request.auth.uid == resource.data.receiverId
+          );
+
+        allow write: if request.auth != null &&
+            request.auth.uid == request.resource.data.senderId &&
+            request.resource.data.receiverId is string &&
+            request.resource.data.text is string;
+      }
+    }
+
+    // ---------------------------
+    // CHAT_SUMMARIES collection
+    // ---------------------------
+    match /chat_summaries/{chatId} {
+
+      // Allow read for user or employer involved in chat
+      allow read: if request.auth != null &&
+                   (request.auth.uid == resource.data.userId ||
+                    request.auth.uid == resource.data.employerId);
+
+      // Prevent clients from modifying summaries
+      allow write: if false;
+    }
+
+    // ---------------------------
+    // DEFAULT FALLBACK
+    // ---------------------------
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
